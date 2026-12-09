@@ -1,0 +1,15 @@
+{
+  "deployedAt": "2026-12-09T05:48:51.668Z",
+  "network": "baseSepolia",
+  "deployer": "0x6c68E4Ee279debF0370295716C732f69E1d25751",
+  "mockUsdc": "0x3691BbC509B88352ee8A3EF34255E714690FA117",
+  "stockKeeper": "0xcdA3d3b20BBE2193454602b9Ad645087C1f00F74",
+  "deployerEthAtDeploy": "0.025",
+  "demoUsdcMinted": "100.0",
+  "caps": {
+    "maxRebalancePct": "10000 (100%)",
+    "maxSpendPerCall": "5000000 (5 USDC)",
+    "x402BudgetUsdc": "10000000 (10 USDC)",
+    "expiresAt": "1799387329"
+  }
+}

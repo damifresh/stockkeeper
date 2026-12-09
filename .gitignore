@@ -1,0 +1,47 @@
+# Secrets — never commit the real one
+.env
+.env.*
+*.env
+# but the template is safe + useful for judges
+!.env.example
+
+# Build artifacts / caches
+node_modules/
+dist/
+build/
+.next/
+cache/
+artifacts/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.acra_*.sqlite*
+
+# Vercel
+.vercel
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Web-specific
+web/node_modules/
+web/.next/
+web/out/
+web/coverage/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo

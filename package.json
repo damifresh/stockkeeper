@@ -1,0 +1,31 @@
+{
+  "name": "stockkeeper",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Self-custodial stock-keeper: keeps your Base tokenized-stock budget and pays the x402 API bills for data it uses. Entry for Base Stocks Maxxing Season, Agentic Stock Finance track.",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc && node --experimental-strip-types -m ./dist/build.mjs",
+    "agent:run": "node agent/agent.mjs",
+    "web:dev": "cd web && next dev",
+    "web:build": "cd web && next build",
+    "vercel": "cd web && vercel --prod",
+    "deploy:agent": "vercel deploy agent/server.mjs --name stockkeeper-agent-xxxx --prod",
+    "evidence:capture": "python3 scripts/capture_evidence.py"
+  },
+  "dependencies": {
+    "@coinbase/x402": "^2.1.0",
+    "viem": "^2.21.26",
+    "zod": "^3.24.2",
+    "ethers": "^6.14.0",
+    "ws": "^8.18.0",
+    "@openzeppelin/contracts": "4.9.6"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.2",
+    "hardhat": "^2.22.17",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "tsup": "^8.3.0"
+  }
+}

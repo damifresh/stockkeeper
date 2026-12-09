@@ -1,0 +1,24 @@
+# StockKeeper — Vercel Live URLs
+
+Production root:    https://web-flax-kappa-13.vercel.app/
+Production ledger:  https://web-flax-kappa-13.vercel.app/ledger
+
+Inspector (debug):  https://vercel.com/unravel4/web/fcns4p4di-unravel4
+Project:            https://vercel.com/unravel4/web  (unravel4 org / "web" project)
+
+Deployed:           2026-12-09 (UTC)
+Runtime:            Next.js 15.5.29 (patched — CVE-2025-66478)
+Region:             Vercel default
+Framework:          nextjs (output: standalone)
+
+Env vars baked in at build time (do NOT change without redeploying):
+  NEXT_PUBLIC_CONTRACT_ADDRESS = 0xcdA3d3b20BBE2193454602b9Ad645087C1f00F74
+  NEXT_PUBLIC_USDC_ADDRESS     = 0x3691BbC509B88352ee8A3EF34255E714690FA117
+  NEXT_PUBLIC_AGENT_ADDRESS    = 0x6c68E4Ee279debF0370295716C732f69E1d25751
+  NEXT_PUBLIC_CHAIN_ID         = 84532
+  NEXT_PUBLIC_SERVICE_NAME     = chainlink-nav (demo)
+
+Verification:
+  GET /        -> HTTP 200 in ~1.4s  (13 live-data markers verified)
+  GET /ledger  -> HTTP 200 in ~0.6s  (13 live-data markers verified)
+  0 occurrences of the `$$<digit>` rendering bug on either page.

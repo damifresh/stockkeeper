@@ -1,0 +1,46 @@
+{
+  "ts": "2026-12-09T05:50:11.055Z",
+  "chainId": "84532",
+  "agent": "0x6c68E4Ee279debF0370295716C732f69E1d25751",
+  "contract": "0xcdA3d3b20BBE2193454602b9Ad645087C1f00F74",
+  "cycles": [
+    {
+      "kind": "payX402",
+      "amount": "2.0",
+      "mockTxHash": "0xaba29ac2932f2cf6ad4900da387a6660f4702a93d5ed0c7c3871db4aa4959a3e",
+      "txHash": "0xc1ef25d0749c8b32dd31dbd186ecbee6fd43ce04b9bb8255127f46394bbc00b4",
+      "block": 69367700,
+      "gasUsed": "162752",
+      "effectiveGasPrice": "6000000"
+    },
+    {
+      "kind": "rebalance",
+      "amount": "1.0",
+      "intentPayload": "{\"weights\":{\"NVDAc\":5000,\"AAPLc\":3000,\"TSLAc\":2000},\"targetDriftBps\":1000}",
+      "intentHash": "0xd0af146e14954e67b869f99215ef839a71a03cbb807f98b1211c4fcc48a6af1c",
+      "txHash": "0x55d0e8ba92f6ce5d4e63790b345ae7d951268a4e9e162dd8367c3ee24e64dc6d",
+      "block": 69367707,
+      "gasUsed": "161388",
+      "effectiveGasPrice": "6000000"
+    }
+  ],
+  "state": {
+    "paused": false,
+    "x402SpendSoFar": "2.0",
+    "invoices": [
+      {
+        "service": "0x6c68E4Ee279debF0370295716C732f69E1d25751",
+        "usdc": "2.0",
+        "at": "2026-12-09T05:50:08.000Z"
+      }
+    ],
+    "rebalances": [
+      {
+        "ref": "1",
+        "usdc": "1.0",
+        "at": "2026-12-09T05:50:10.000Z",
+        "intent": "0xd0af146e14954e67b869f99215ef839a71a03cbb807f98b1211c4fcc48a6af1c"
+      }
+    ]
+  }
+}

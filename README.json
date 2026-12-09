@@ -1,0 +1,7 @@
+{
+  "keymap": {
+    "TokenizedStocksAPI": "StockKeeper._tokenizedStocks()",
+    "x402Agent": "StockKeeper.payX402()",
+    "UIReads": "StockKeeper.positionOf(owner, token)"
+  }
+}
