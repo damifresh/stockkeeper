@@ -111,7 +111,6 @@ npm run vercel                           # deploy
 MIT — see LICENSE.
 
 ## Attribution
-- Built with ARTEX / Forge during Stocks Maxxing Season
 - B20: Coinbase Base
 - x402: x402-foundation (Apache-2.0, Coinbase engineers)
 - Tokenized Stocks API: docs.base.org (read-only, no key)
